@@ -1,0 +1,12 @@
+B1 threshold=0.7, initial=Huế, after tentative claim=Huế
+.B1 threshold=0.4, initial=Huế, after tentative claim=Busan
+.B2 disabled: both facts retained; TTL=10: name expired at 110, refreshed location at 115
+.B3 fake provider integration (no real model or provider billing)
+| Agent | Mode | Recall | Prompt tokens (estimate) | Provider input tokens | Provider output tokens |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Baseline | offline | 0.0 | 19 | n/a | n/a |
+| Baseline | live | 0.0 | 19 | 34 | 8 |
+| Advanced | offline | 1.0 | 29 | n/a | n/a |
+| Advanced | live | 1.0 | 135 | 34 | 8 |
+.
+4 passed in 0.11s
